@@ -7,7 +7,7 @@ Publicar na Wiki a sequência de navegação do FLuxo principal (caminho feliz) 
 
 [Protipo.pdf](https://github.com/user-attachments/files/26169393/Protipo.pdf)
 
-Apresentação do protótipo: [text](https://www.youtube.com/watch?v=Wi2lTCQEM3Q)
+Apresentação do protótipo: [Entrega 1_N1](https://www.youtube.com/watch?v=Wi2lTCQEM3Q)
 
 Lista de classes candidatas para projeto (NEM TODOS OS CANDITADOS ESTARÃO PRESENTES NO DIAGRAMA DE CLASSES):
 
