@@ -5,7 +5,7 @@ Para isso, use o roteiro de Material de Apoio - Como Construir um diagrama de Cl
 Publiquem os diagramas gerados de forma organizada na WIKI.
 Post o link da WIKI na entrega da Tarefa.
 
-<img width="1074" height="759" alt="image" src="https://github.com/user-attachments/assets/a84d2302-b57f-4164-b034-3663defbc0f5" />
+<img width="863" height="720" alt="image" src="https://github.com/user-attachments/assets/25dae79f-1cd4-4685-a5de-c52d08047927" />
 
 
 https://drive.google.com/file/d/1p1j_-8asqwDElAOv6FKSpr9ltSKTIxtA/view?usp=sharing
