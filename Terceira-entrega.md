@@ -13,6 +13,10 @@ Diagrama de Sequência
 [Frame 39.pdf](https://github.com/user-attachments/files/27248226/Frame.39.pdf)
 
 
-**ABRIR IMAGEM EM NOVA ABA DO NAVEGADOR PARA MELHOR VIZUALIZAÇÃO**
+**ABRIR IMAGEM EM NOVA ABA DO NAVEGADOR PARA MELHOR VIZUALIZAÇÃO OU USAR LINK ABAIXO PARA DOWNLOAD PDF**
+
+
+[Download PDF](https://github.com/user-attachments/files/27248226/Frame.39.pdf)
+
 
 Como não houve comentários relacionados a falta da operadora do cartão no Diagrama de Classes, o grupo (EU) compreendeu que a operadora deveria ser tratada como um agente externo ao sistema
