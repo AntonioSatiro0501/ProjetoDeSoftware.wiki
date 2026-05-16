@@ -2,8 +2,7 @@ O grupo deve desenhar o Diagrama de Sequência e o diagrama de classes de projet
 
 Digrama de Classes de Projeto
 
-<img width="1087" height="789" alt="image" src="https://github.com/user-attachments/assets/46d58a44-1b18-4788-9b94-7c32a33ce74d" />
-
+<img width="1075" height="765" alt="image" src="https://github.com/user-attachments/assets/7200afdf-d8d3-4fca-96bc-0ad9acaa6a55" />
 
 Foi adicionada uma forma de lidar com a entrega, como pedido na correção da segunda entrega, e o Diagrama de Classes de Domínio não mais engloba métodos e níveis de privacidade que apenas deveriam ser apresentados no Digrama de Classes de Projeto  
 
