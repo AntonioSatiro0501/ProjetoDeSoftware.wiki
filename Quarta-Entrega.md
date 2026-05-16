@@ -13,3 +13,4 @@ Importante todo o conteúdo de desenho da solução e o códio-fonte deve estar 
 Deverá ser entregue e publicado na WIKI um Video com a explicação do Código-fonte por meio do Diagramas UML mostrando a relação entre eles e com exemplos do sistema funcionando exercitando o fluxo principal do Caso de Uso .
 peso 2 entrega da N2 .
 
+[Video](https://youtu.be/85mHs3eoDGk)
