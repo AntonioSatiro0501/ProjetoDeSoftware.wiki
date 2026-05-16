@@ -9,13 +9,9 @@ Foi adicionada uma forma de lidar com a entrega, como pedido na correção da se
 
 Diagrama de Sequência
 
-
-<img width="2885" height="4424" alt="Frame 39 (1)" src="https://github.com/user-attachments/assets/ebcacf40-a5e0-46f2-9304-ce1a0b87a2d0" />
+<img width="3680" height="2799" alt="diagramafinal" src="https://github.com/user-attachments/assets/2b199f4f-8250-43ae-a809-ddbfa15afbf7" />
 
 
 **ABRIR IMAGEM EM NOVA ABA DO NAVEGADOR PARA MELHOR VIZUALIZAÇÃO**
 
-[Imagem Expandida](https://github.com/user-attachments/assets/ebcacf40-a5e0-46f2-9304-ce1a0b87a2d0)
-
-
-Como não houve comentários relacionados a falta da operadora do cartão no Diagrama de Classes, o grupo (EU) compreendeu que a operadora deveria ser tratada como um agente externo ao sistema
+[Imagem Expandida](https://github.com/user-attachments/assets/2b199f4f-8250-43ae-a809-ddbfa15afbf7)
